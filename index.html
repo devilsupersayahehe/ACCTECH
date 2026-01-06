@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ACC Tech - Công Nghệ Tương Lai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Exo 2', sans-serif;
+        background-color: #030014;
+        color: #e2e8f0;
+        overflow-x: hidden;
+        cursor: none;
+      }
+      
+      /* Global Tech Font - Updated to Chakra Petch for better Vietnamese support */
+      .font-tech {
+        font-family: 'Chakra Petch', sans-serif;
+      }
+
+      /* Scanline Effect - Cinematic Look */
+      .scanlines {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.1));
+        background-size: 100% 4px;
+        pointer-events: none;
+        z-index: 999;
+        opacity: 0.3;
+      }
+      
+      /* Glass Panel Optimized */
+      .glass-panel {
+        background: rgba(13, 13, 20, 0.7);
+        backdrop-filter: blur(8px); /* Reduced blur for performance */
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(167, 55, 55, 0.2);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+      }
+      
+      .glass-panel-hover:hover {
+        border-color: #a73737;
+        box-shadow: 0 0 20px rgba(167, 55, 55, 0.4);
+      }
+
+      .text-glow {
+        text-shadow: 0 0 10px rgba(167, 55, 55, 0.8);
+      }
+
+      .brand-gradient-bg {
+        background: linear-gradient(135deg, #7a2828 0%, #b91c1c 100%);
+      }
+      
+      .brand-gradient-text {
+        background: linear-gradient(to right, #fca5a5, #ef4444);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #020617; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #a73737; 
+        border-radius: 3px;
+      }
+
+      .perspective-1000 {
+        perspective: 1000px;
+      }
+
+      /* Marquee Animation */
+      @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-100%); }
+      }
+      .animate-marquee {
+        animation: marquee 30s linear infinite;
+      }
+      .animate-marquee:hover {
+        animation-play-state: paused;
+      }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <div id="root"></div>
+  </body>
+</html>
